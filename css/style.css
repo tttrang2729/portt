@@ -1,0 +1,631 @@
+@charset "utf-8";
+/* 폰트 임포트 */
+@import url('https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap');
+
+/* ----------------------------------------
+   기본 스타일
+---------------------------------------- */
+body {
+    font-family: 'NanumSquare', sans-serif;
+    color: #ffffff;
+    background-color: #050C0E;
+    margin: 0;
+    padding: 0;
+}
+
+/* 색상 변수 (주조색/보조색/배경) */
+:root {
+    --primary: #C0FAF6;
+    --secondary: #FFD97D;
+    --header-bg: #0c1316;
+    --bg: #050C0E;
+}
+
+/* ----------------------------------------
+   HEADER
+---------------------------------------- */
+.header {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--header-bg);
+    position: relative;
+}
+
+.h_header {
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.h_header > li:nth-child(2) {
+    width: 130px;
+    line-height: 50px;
+    text-align: center;
+    background-color: #FFD97D;
+    border-radius: 20px;
+    font-family: "Do Hyeon", sans-serif;
+    font-weight: 400; /* Do Hyeon은 400만 지원 */
+    font-size: 20px;
+    color: #000;
+}
+
+.video1 video {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 820px;
+    object-fit: cover;
+    opacity: 0.2;
+}
+
+/* HEADER 텍스트 */
+.h_word {
+    position: absolute;
+    z-index: 10;
+    top: 15%;
+    left: 40%;
+    text-align: center;
+    font-family: "Do Hyeon", sans-serif;
+    font-weight: 400;
+}
+
+.h_word > li:nth-child(1),
+.h_word > li:nth-child(2) {
+    font-size: 4em;
+    font-weight: 400;
+}
+
+.h_word > li:nth-child(1) {
+    padding-top: 200px;
+}
+
+.h_word > li:nth-child(2) {
+    line-height: 100px;
+}
+
+.h_word > li:nth-child(3) {
+    font-size: 5em;
+    line-height: 100px;
+    padding-top: 200px;
+    animation: move1 1s infinite;
+}
+
+@keyframes move1 {
+    50% {
+        transform: translateY(20px);
+    }
+}
+
+/* ----------------------------------------
+   MAIN / MENU
+---------------------------------------- */
+.main {
+    width: 100%;
+    height: 100vh;
+}
+
+.menu {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--header-bg);
+    position: absolute;
+    z-index: 10;
+}
+
+.menu > li {
+    width: 200px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.3em;
+    cursor: pointer;
+}
+
+.menu li a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    line-height: 80px;
+    cursor: pointer;
+}
+
+.fixed {
+    position: fixed;
+    width: 100%;
+    left: 0;
+    top: 0;
+    z-index: 10;
+}
+
+.color {
+    color: var(--secondary) !important;
+}
+
+/* ----------------------------------------
+   PROFILE
+---------------------------------------- */
+.profile {
+    width: 60%;
+    height: calc(100vh - 100px);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    z-index: 5;
+    padding-top: 100px;
+}
+
+.left_p {
+    width: 30%;
+    position: relative;
+    z-index: 10;
+}
+
+.left_p img {
+    padding-bottom: 20px;
+    width: 180px;
+}
+
+.pro_1 > li {
+    line-height: 23px;
+}
+
+.right_p {
+    width: 70%;
+    position: relative;
+    z-index: 10;
+}
+
+/* Education */
+.pro1 > p {
+    width: 140px;
+    line-height: 35px;
+    background-color: #C0FAF6;
+    border-radius: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #000;
+    font-weight: 800;
+}
+
+.ed {
+    display: flex;
+    padding-right: 50px;
+}
+
+.ed > li {
+    line-height: 25px;
+    margin-right:40px; 
+}
+
+.ed > li > span {
+    font-size: 14px;
+    color: #9b9b9b;
+    margin-left: 0;
+    margin-top: 7px;
+    font-weight: bold;
+}
+
+.ed_img img {
+    width: 600px;
+    height: 20px;
+    margin-left: 40px;
+}
+
+/* Certification */
+.right_p > ul {
+    margin: 30px 0;
+}
+
+.right_p > ul > p {
+    width: 140px;
+    line-height: 35px;
+    background-color: var(--primary);
+    border-radius: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #000;
+    font-weight: 800;
+    margin-top: 80px;
+}
+
+.right_p > ul > li {
+    line-height: 27px;
+}
+
+.right_p > ul > li > span {
+    font-size: 14px;
+    color: #9b9b9b;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+/* ----------------------------------------
+   STARS
+---------------------------------------- */
+.star{position: absolute; z-index: 1; filter: blur(2px);}
+.star1{top: 150px; left: 30px;}
+.star2{bottom: 450px; right: 20%; width: 20px;}
+.star3{top: 52%; left: 50%;}
+.star4{bottom: 20%; right: 20px;}
+.star5{top: 180px; right: 100px;}
+.star6{bottom: 150px; left: 80px;}
+.star7{bottom: 550px; left: 450px;}
+
+/*스킬*/
+
+.pro3{
+    width: 140px;
+    line-height: 35px;
+    background-color: #C0FAF6;
+    border-radius: 30px;
+    text-align: center;
+    color: #000;
+    font-weight: 800;
+    font-size: 18px;   
+    margin: 0 auto;
+}
+
+
+ .circle-container1 {
+    width: 100%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .circle {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    padding: 10px 20px;
+  }
+
+  .circle svg {
+    transform: rotate(-90deg);
+  }
+
+  .bg {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 10;
+  }
+
+  .progress {
+    fill: none;
+    stroke: #FFD97D;
+    stroke-width: 10;
+    stroke-dasharray: 314; /* 2 * π * r (r = 50) */
+    stroke-dashoffset: 314;
+    transition: stroke-dashoffset 2s ease;
+  }
+
+  .percent-text {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  .label-text {
+    position: absolute;
+    top: 130px; /* 원 높이 120px + 약간 여백 */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Do Hyeon', sans-serif; /* 기존 폰트와 맞춤 */
+}
+.circle-container2 {
+    width: 100%;
+    margin: 30px auto;
+    padding-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+.contents{width: 80%; height: 100%; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-top: 100px; cursor: pointer; margin: 0 auto;}
+.con{width: calc(50% - 10px); text-align: center; padding-bottom: 100px; box-sizing: border-box;}
+.con img {width: 80%; height: auto; opacity: 1s;}
+.con p{ width: 80%;  font-size: 20px; line-height: 50px; text-align: left; padding-left: 8vw; font-weight: 500;}
+
+
+
+
+.footer {
+    width: 100%;
+    background-color: #0c1316;
+    color: #fff;
+    font-family: "Do Hyeon", sans-serif;
+    padding: 70px 0;
+}
+
+/* 레이아웃 */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 0 40px;
+}
+
+/* 로고 */
+.footer .f_logo img {
+    width: 110px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+/* 중앙 텍스트 */
+.footer .thank {
+    text-align: center;
+    flex: 1;
+}
+.footer .thank p {
+    font-size: 26px;
+    margin: 6px 0;
+    color: #fff;
+}
+.footer .thank .copy {
+    font-size: 14px;
+    color: #999;
+    margin-top: 10px;
+}
+
+/* CONTACT */
+.footer .f_info {
+    text-align: right;
+}
+.footer .contact-title {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-weight: 600
+  ;
+}
+.footer .f_con1 {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer .f_con1 li {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+.footer .f_con1 i {
+    color: #fff;
+}
+
+/* 톡하기 버튼 */
+.footer .kakao-btn {
+    margin-top: 18px;
+}
+.footer .kakao-btn button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fae100;
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 12px rgba(250, 225, 0, 0.4);
+}
+.footer .kakao-btn button img {
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+}
+.footer .kakao-btn button:hover {
+    background-color: #ffe94a;
+    transform: translateY(-2px);
+}
+
+/* QR 팝업 스타일 */
+.qr-modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.qr-modal.active {
+    display: flex;
+}
+
+.qr-content {
+    background: #fff;
+    color: #000;
+    padding: 40px 50px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 25px rgba(255,255,255,0.3);
+    animation: popUp 0.3s ease;
+    max-width: 420px;
+    width: 90%;
+}
+
+.qr-content img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.qr-content p {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #333;
+}
+
+.qr-content .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    color: #555;
+    cursor: pointer;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes popUp {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+    .footer .f_info {
+        text-align: center;
+    }
+    .footer .f_con1 li {
+        justify-content: center;
+    }
+}
+
+
+
+/*미디어쿼리*/
+@media all and (max-width:767px){
+    .h_header{width: 100%; background-color: #0c1316;}
+    .h_header>li{margin: 0 40px;}
+    .header{background-color: #050C0E;}
+    .video1 video {position: relative; z-index: 1; width: 100%; height: calc(100vh - 60px); object-fit: cover; }
+
+
+    .menu{height: 60px;}
+    .menu>li{font-size: 1.1em;}
+
+    .h_word{top: 15%; left: 25%;}
+    .h_word>li:nth-child(1),.h_word>li:nth-child(2) {font-size: 2.5em; }
+    .h_word>li:nth-child(3){font-size: 4em; padding-top: 50px; }
+
+    .video1 video { width: 100%; overflow: hidden; }
+    .star img{ width: 50%;}
+    .star1{top: 250px; left: 30px;}
+    .star3{top: 810px; left: 40%;}
+    .star5{top: 530px; right: 50px;}
+    .star7{top: 700px; left: 10px;}
+    .star6{top: 250px; left: 330px;}
+
+
+    .profile{ display: block; width: 90%; height: auto; padding-top: 0px;  margin: 0 auto;}
+    .left_p img{width: 30%; padding-top: 100px;}
+    .left_p{width: 100%; font-size: 0.9; text-align: center; margin-bottom: 40px;}
+    .pro_1>li{line-height: 22px; font-size: 1em;}
+    .right_p>ul>li>img{width: 50vh;}
+    .right_p{width: 100%; padding-top: 0px; padding-left: 30px;}
+    .right_p>ul{margin: 0; margin-bottom: 10px;}
+    .right_p>ul>li{line-height: 20px; font-size: 0.9em;}
+    .right_p>ul>p{font-size: 0.8em; width: 115px; line-height: 25px;
+    text-align: center; width: 110px; text-align: center;}
+    .right_p>ul>li>span{font-size: 0.7em;}
+
+
+    .contents{width: 100%; height: 100%; display: flex; flex-direction: column;}
+    .con{width: 100%; height: auto; padding-bottom: 30px; box-sizing: border-box;}
+    .con img{width: 100%; height: 320px;}
+    .con1{padding-top: 100px;}
+    .con p{font-size: 20px; line-height: 50px; text-align: center;  font-weight: 500; padding-left: 0px;}
+
+}
+
+/*pages*/
+.page {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgb(255, 255, 255); z-index: 100; display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center;
+  padding: 20px 0;  
+  overflow-y: auto; 
+  transition: all 0.2s;
+  margin: 0 auto;
+}
+.page_title { color: #050C0E; text-align: center; margin-bottom: 20px;}
+
+.page_title img {
+    padding-top: 100px;
+}
+.page_title h1{margin-top: 100px;}
+.page_title h1 a {
+    display: inline-block;
+    padding: 20px 40px;
+    border: 2px solid #050C0E;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.page_title h1 a:hover {
+    background-color: #050C0E;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+
+.page img {
+  max-width: 90%;
+  height: auto;
+  margin-bottom: 20px; display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.close { position: fixed; top: 20px; left: 100px; padding: 10px 20px; border: none; cursor: pointer; font-size: 3em; font-weight: bold; background: none; background-color: #fcfcfc;}
